@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+local.settings.json
+.python_packages/
+.vscode/
+
+*.pyc
+*.pyo
+
+api/.venv/
+api/__pycache__/
+
+.env

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>CST8921 – Code-First Static Site</title>
+</head>
+<body>
+  <h1>Hello from a code-deployed static site</h1>
+  <p>Visits to this page: <span id="count">loading…</span></p>
+
+  <script src="config.js"></script>
+  <script>
+    fetch(`${window.API_BASE}/api/visits`)
+      .then(r => r.json())
+      .then(d => { document.getElementById("count").textContent = d.count; })
+      .catch(() => { document.getElementById("count").textContent = "API unavailable"; });
+  </script>
+</body>
+</html>

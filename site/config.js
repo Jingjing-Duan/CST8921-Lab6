@@ -1,0 +1,1 @@
+window.API_BASE = "https://cst8921lab6duan0029func.azurewebsites.net";
